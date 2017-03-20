@@ -31,7 +31,6 @@ Site navigation diagram/organization diagram.
 
 
 # Citations  
-the comic book wikis we used to "borrow" info from  
 The DC Comics wikia, for information on DC characters:  
 [http://dc.wikia.com/wiki/DC_Comics_Database](http://dc.wikia.com/wiki/DC_Comics_Database)  
   
