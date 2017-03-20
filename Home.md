@@ -41,6 +41,6 @@ the NASA fair use images we used
 
 Splash for team collaboration/communication 
    
-Namecheap for the domain name   
-
+Namecheap, for domain name services:   
+[https://www.namecheap.com/](https://www.namecheap.com/)  
 
