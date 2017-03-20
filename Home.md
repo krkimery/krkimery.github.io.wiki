@@ -36,7 +36,8 @@ The DC Comics wikia, for information on DC characters:
 [http://dc.wikia.com/wiki/DC_Comics_Database](http://dc.wikia.com/wiki/DC_Comics_Database)  
   
 
-the NASA fair use images we used  
+NASA, for fair use images we used as a background:
+[https://www.jpl.nasa.gov/visions-of-the-future/](https://www.jpl.nasa.gov/visions-of-the-future/)  
   
 
 Splash for team collaboration/communication 
