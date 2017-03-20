@@ -7,7 +7,7 @@ NASA, for fair use images we used as a background:
 [https://www.jpl.nasa.gov/visions-of-the-future/](https://www.jpl.nasa.gov/visions-of-the-future/)  
   
 
-Slack,for team collaboration and communication:  
+Slack, for team collaboration and communication:  
 [https://slack.com/](https://slack.com/) 
 
 Bootstrap, for css framework:  
