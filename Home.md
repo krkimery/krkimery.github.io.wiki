@@ -31,7 +31,9 @@ Site navigation diagram/organization diagram.
 
 
 # Citations  
-the comic book wikis we used to "borrow" info from  
+the comic book wikis we used to "borrow" info from
+The DC Comics wikia, for information on DC characters:
+[http://dc.wikia.com/wiki/DC_Comics_Database](http://dc.wikia.com/wiki/DC_Comics_Database)  
 the NASA fair use images we used  
 Splash for team collaboration/communication
 Namecheap for the domain name
