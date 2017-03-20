@@ -40,7 +40,11 @@ NASA, for fair use images we used as a background:
 [https://www.jpl.nasa.gov/visions-of-the-future/](https://www.jpl.nasa.gov/visions-of-the-future/)  
   
 
-Splash for team collaboration/communication 
+Slack,for team collaboration and communication:  
+[https://slack.com/](https://slack.com/) 
+
+Bootstrap, for css framework:  
+[http://getbootstrap.com/](http://getbootstrap.com/)
    
 Namecheap, for domain name services:   
 [https://www.namecheap.com/](https://www.namecheap.com/)  
