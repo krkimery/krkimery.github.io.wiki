@@ -1,6 +1,6 @@
 # Comic Book Universe  
 
-## Team Heroes:
+## Members of Team Hero:
 Kyle Kimery  
 Nicholas Frawley  
 Roberto Salinas  
@@ -9,7 +9,7 @@ Ivy Markwell
   
   
   
-# Introduction  
+## Introduction  
 The aim of project Comic Book Universe is to create a unified resource for comic book enthusiasts to access information regarding their hobby in a simple, effective, and sleek package. With a goal of stylish minimalism, our team has aggregated information on comic book heroes, villains, and organizations from many sources.
 
 
