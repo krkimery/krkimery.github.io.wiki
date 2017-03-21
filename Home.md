@@ -1,6 +1,6 @@
 # Comic Book Universe  
 
-## Members of Team Hero:
+## Members of Team Hero
 Kyle Kimery  
 Nicholas Frawley  
 Roberto Salinas  
