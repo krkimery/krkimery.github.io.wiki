@@ -1,3 +1,8 @@
 # Hosting  
-GitHub pages via namecheap domain. elaborate more somehow?
-
+All content on the website is hosted on GitHub Pages. The website is based out of a repository following the GitHub pages naming system (krkimery.github.io). This automatically allows all of the content to be accessed using the repo's name as the URL.  
+  
+  
+To allow our users to access our site without having to remember the complicated repo name we claimed a domain name (ineedaherotosave.me) using namecheap.com. Using their free DNS service , we pointed our newly claimed domain name at the IP address of our repo.  
+  
+  
+Now, visitors to the site can access it via the repo name (krkimery.github.io) or via the memorable domain name acquired from namecheap (ineedaherotosave.me). This simple URL follows are design ideals of simple, elegant, simplicity. 
