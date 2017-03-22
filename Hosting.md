@@ -8,4 +8,5 @@ To allow our users to access our site without having to remember the complicated
 Now, visitors to the site can access it via the repo name (krkimery.github.io) or via the memorable domain name acquired from namecheap (ineedaherotosave.me). This simple URL follows are design ideals of simple, elegant, simplicity. 
   
   
-![Hosting Diagram](https://github.com/krkimery/krkimery.github.io/blob/dev/wiki/Hosting%20Diagram.jpg)
+![Hosting Diagram](https://github.com/krkimery/krkimery.github.io/blob/dev/wiki/Hosting%20Diagram.jpg)  
+_Image 1: With a domain name from Namcheap.com, users can either access the website through the github repo name or via the ineedaherotosave.me domain._ 
