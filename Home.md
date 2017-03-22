@@ -12,7 +12,7 @@ Ivy Markwell
 ## Introduction  
 The aim of project Comic Book Universe is to create a unified resource for comic book enthusiasts to access information regarding their hobby in a simple, effective, and sleek package. With a goal of stylish minimalism, our team has aggregated information on comic book heroes, villains, and organizations from many sources.  
   
-  
+  ![Site map diagram](https://github.com/krkimery/krkimery.github.io/blob/dev/wiki/Site%20map%20diagram.jpg)
   
 ## Use Cases  
 Use cases include: fans who want to read more about their favorite heroes and heroines, aspiring authors who want to draw information from established comics, and comic book critics who want to easily compare villains.Our goal is to become the go-to source for anyone seeking information on anything in any comic book universe. With exhaustive information delivered in a sleek UI compatible with all devices we will realize this goal.
