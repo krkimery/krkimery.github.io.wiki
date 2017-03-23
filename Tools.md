@@ -24,3 +24,6 @@ _Image 1: With the Bootstraps template, content is resized to fit the browser wi
   
 ## W3.CSS  
 W3.CSS is a free, fair-use tool that provides responsive, aesthetic css frameworks. In our site design, we needed to find a balance between overwhelming amounts of information and minimalist appearance. Using W3 cards allows us to provide detailed information for each hero, villain, and organization with minimal clutter.  
+  
+![Example of cards layout](https://github.com/krkimery/krkimery.github.io/blob/dev/wiki/cards%20diagram.jpg)
+_Image 2: An example of the cards inspired by W3 School's CSS._
