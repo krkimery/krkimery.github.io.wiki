@@ -16,3 +16,5 @@ Bootstrap, for css framework:
 Namecheap, for domain name services:   
 [https://www.namecheap.com/](https://www.namecheap.com/)  
 
+W3 Schools, for free and fair-use css:  
+[https://www.w3schools.com/w3css/](https://www.w3schools.com/w3css/)
