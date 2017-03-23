@@ -1,3 +1,5 @@
+To achieve our design ideals of a simple but effective build, we needed to make our content easily accessible to all potential users. We accomplished this task by creating a catchy and relevant domain name: ineedaherotosave.me  
+  
 # Hosting  
 All content on the website is hosted on GitHub Pages. The website is based out of a repository following the GitHub pages naming system (krkimery.github.io). This automatically allows all of the content to be accessed using the repo's name as the URL.  
   
