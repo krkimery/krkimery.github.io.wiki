@@ -24,6 +24,7 @@ Bootstrap is a collection of css frameworks that focus on responsive, mobile-fri
 ![Desktop to mobile change](https://github.com/krkimery/krkimery.github.io/blob/master/wiki/splash%20diagram.jpg) 
 _Image 1: With the Bootstraps template, content is resized to fit the browser window nicely._ 
   
+Bootstraps CSS templates were used in the development of the Splash, and individual content pages.  
   
   
 ## W3.CSS  
@@ -31,3 +32,6 @@ W3.CSS is a free, fair-use tool that provides responsive, aesthetic css framewor
   
 ![Example of cards layout](https://github.com/krkimery/krkimery.github.io/blob/dev/wiki/cards%20diagram.jpg)
 _Image 2: An example of the cards inspired by W3 School's CSS._
+  
+W3 School's CSS templates were used in the development of the the Hero, Villain, and Organization table pages.  
+  
