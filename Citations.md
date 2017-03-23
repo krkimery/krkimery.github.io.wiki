@@ -17,4 +17,7 @@ Namecheap, for domain name services:
 [https://www.namecheap.com/](https://www.namecheap.com/)  
 
 W3 Schools, for free and fair-use css:  
-[https://www.w3schools.com/w3css/](https://www.w3schools.com/w3css/)
+[https://www.w3schools.com/w3css/](https://www.w3schools.com/w3css/)  
+  
+Flashuser, for custom CSS:  
+[http://www.flashuser.net/css3-pricing-table-ui-element](http://www.flashuser.net/css3-pricing-table-ui-element)
