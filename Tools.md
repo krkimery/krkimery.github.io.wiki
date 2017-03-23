@@ -20,7 +20,10 @@ During the course of the project, our team relied upon several design tools to e
   
  ![Bootstrap](https://pkp.sfu.ca/wp-content/uploads/2016/09/bootstrap-logo.png)  
 ## Bootstrap  
+Bootstrap is a collection of css frameworks that focus on responsive, mobile-friendly design. By implementing and altering their templates, we are able to allow our website to be multi-platform and user-friendly. The way this feature works is by defining, in css, different column widths based upon the width of the browser viewing the content. Resizing the browser window brings the elements on the page closer together, but before the elements collide, the column widths are redefined and the elements stack neatly upon eachother.  
   
+![Desktop to mobile change](https://github.com/krkimery/krkimery.github.io/blob/master/wiki/splash%20diagram.jpg) 
+_Image 1: With the Bootstraps template, content is resized to fit the browser window nicely._ 
   
   
   
