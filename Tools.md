@@ -1,3 +1,7 @@
+Throughout the course of this undertaking, our team used many tools to assist us. Any project involving five people will necessarily encounter obstacles due to differing schedules and availability. To overcome this, our team often cooperated remotely, and couldn't discuss the project face-to-face. We achieved this with several collaboration tools.  
+  
+In pursuit of design excellence, the team drew inspiration from many online sources to implement the most responsive and user-friendly interfaces on the website. Several design tools aided us in the endeavor.  
+
 # Collaboration Tools  
 Our team made extensive use of several tools to facilitate communication and effective collaboration. The following tools allowed us to work cohesively while working remotely from each other.   
 ## GitHub and Git
