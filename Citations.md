@@ -1,6 +1,6 @@
 "If I have seen further than others, it is by standing on the shoulders of giants." - Sir Isaac Newton  
   
-Any great undertaking is built upon others' work. Here is a list of the various resources that have contributed, in one way or another, to our success:  
+Any great undertaking is built upon others' work. Below is a list of resources that have contributed, in some form or another, to our success. Image, video, and other multimedia sources are used on our site, linked directly from their respective pages. 
 # Citations  
 The DC Comics wikia, for information on DC characters:  
 [http://dc.wikia.com/wiki/DC_Comics_Database](http://dc.wikia.com/wiki/DC_Comics_Database)  
