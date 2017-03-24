@@ -24,3 +24,13 @@ W3 Schools, for free and fair-use css:
   
 Flashuser, for custom CSS:  
 [http://www.flashuser.net/css3-pricing-table-ui-element](http://www.flashuser.net/css3-pricing-table-ui-element)
+  
+  
+# Image Sources  
+  
+Marvel character images:  
+[http://marvel.wikia.com/](http://marvel.wikia.com/)  
+  
+DC Comics character images:  
+[http://dc.wikia.com/wiki/](http://dc.wikia.com/wiki/)  
+  
