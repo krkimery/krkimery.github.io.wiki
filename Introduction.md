@@ -9,5 +9,5 @@ Use cases include: fans who want to read more about their favorite heroes and he
   
   
 
-  ![Splash page on different devices](https://github.com/krkimery/krkimery.github.io/blob/master/wiki/splash%20diagram.jpgg)  
+  ![Splash page on different devices](https://github.com/krkimery/krkimery.github.io/blob/master/wiki/splash%20diagram.jpg)  
   _Image 2: The splash page of our site displays a different format for mobile and traditional users. This versatility allows our users to easily read information on tablets and mobile phones._
