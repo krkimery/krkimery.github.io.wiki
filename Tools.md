@@ -48,3 +48,4 @@ By treating each row, and in turn each element in that row, as instances in an a
   
 ## Pagination  
   
+![Pagination example](https://github.com/krkimery/krkimery.github.io/blob/master/wiki/pagination%20diagram.JPG)
