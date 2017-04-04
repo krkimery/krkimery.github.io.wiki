@@ -37,3 +37,13 @@ W3 School's CSS templates were used in the development of the the Hero, Villain,
   
   
 # Javascript Design Tools  
+Two core goals of this project were depth of information and ease of use. However, as the amount of data hosted by our site grew, the average time spent searching for one specific villain or hero grew exponentially. Our two most important design ideals were seemingly at odds with each other.  
+  
+However, with the assistance of several Javascript scripts we were able to create clever, effective solutions to this dilemma. Specifically, we implemented sorting and pagination with Javascript.
+   
+## Sorting
+     
+  
+  
+## Pagination  
+  
