@@ -10,7 +10,7 @@ The downside of this feature of GitHub is that the only way for users to access 
 Now, visitors to the site can access it via the repo name (krkimery.github.io) or via the memorable domain name acquired from namecheap (ineedaherotosave.me). This simple URL follows are design ideals of simple, elegant, simplicity. 
   
   
-![Hosting Diagram](https://github.com/krkimery/krkimery.github.io/blob/dev/wiki/Hosting%20Diagram.jpg)  
+![Hosting Diagram](https://github.com/krkimery/krkimery.github.io/blob/master/wiki/Hosting%20Diagram.jpg)  
 _Image 1: With a domain name from Namcheap.com, users can either access the website through the github repo name or via the ineedaherotosave.me domain._  
   
 Both methods ultimately access the same content. Importantly, despite the existence of the ineedaherotosave.me domain name, the name of the repo still accesses the content of the site. Both methods are  viable, however the ineedaherotosave.me is memorable, short, and effective. 
