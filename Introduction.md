@@ -1,7 +1,7 @@
 ## Introduction  
 The aim of project Comic Book Universe is to create a unified resource for comic book enthusiasts to access information regarding their hobby in a simple, effective, and sleek package. With a goal of stylish minimalism, our team has aggregated information on comic book heroes, villains, and organizations from many sources.  
   
-  ![Site map diagram](https://github.com/krkimery/krkimery.github.io/blob/dev/wiki/Site%20map%20diagram.jpg)
+  ![Site map diagram](https://github.com/krkimery/krkimery.github.io/blob/master/wiki/Site%20map%20diagram.jpg)
   _Image 1: The site map diagram for ineedaherotosave.me implements our core ideas of simple functionality and    organization._ 
   
 ## Use Cases  
@@ -9,5 +9,5 @@ Use cases include: fans who want to read more about their favorite heroes and he
   
   
 
-  ![Splash page on different devices](https://github.com/krkimery/krkimery.github.io/blob/dev/wiki/splash%20diagram.jpg)  
+  ![Splash page on different devices](https://github.com/krkimery/krkimery.github.io/blob/master/wiki/splash%20diagram.jpgg)  
   _Image 2: The splash page of our site displays a different format for mobile and traditional users. This versatility allows our users to easily read information on tablets and mobile phones._
