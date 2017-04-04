@@ -14,7 +14,7 @@ Slack is cloud-based team communication tool. Our team used Slack as a primary c
   
   
   
-# Design Tools  
+# HTML/CSS Design Tools  
 During the course of the project, our team relied upon several design tools to ensure consistency and quality in our css. The following tools allowed us to achieve the sleek, and aesthetic user experience we set out to create in this endeavor.  
   
  ![Bootstrap](https://pkp.sfu.ca/wp-content/uploads/2016/09/bootstrap-logo.png)  
@@ -35,3 +35,5 @@ _Image 2: An example of the cards inspired by W3 School's CSS._
   
 W3 School's CSS templates were used in the development of the the Hero, Villain, and Organization table pages.  
   
+  
+# Javascript Design Tools  
