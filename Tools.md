@@ -48,4 +48,11 @@ By treating each row, and in turn each element in that row, as instances in an a
   
 ## Pagination  
   
-![Pagination example](https://github.com/krkimery/krkimery.github.io/blob/master/wiki/pagination%20diagram.JPG)
+![Pagination example](https://github.com/krkimery/krkimery.github.io/blob/master/wiki/pagination%20diagram.JPG)  
+_Image 3: An example of pagination in use on one of the model page's tables. Buttons allow intuitive, effective movement between several screens worth of data._  
+  
+Pagination is the practice of breaking up a long list of elements into several, smaller lists. Our problem of overwhelming amounts of data slowing down the customer is alleviated by divvying the daunting rows of data into much more manageable "bite-sized" snippets of data.   
+  
+In Javascript, pagination is achieved by declaring a desired maximum number of rows for each page, and then dividing the total number of rows by this desired value, rounding up. New HTML elements are created at the bottom of the page, linking to the other pages of the table. Naturally, checks must be in place to ensure that the user doesn't try and navigate outside of the bounds of the table by using the "next" and "previous" buttons. This is a simple task when storing the elements of the table in an array and checking the index of the current element.  
+  
+The combination of Javascript pagination and sorting is a powerful one. The user is able to organize the data in any way they see fit, and then easily, quickly navigate between short, easily-readable pages of rows. With this one-two punch, our team is able to conquer the aforementioned dilemma of size versus ease of use.  
