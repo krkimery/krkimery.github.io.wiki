@@ -39,11 +39,12 @@ W3 School's CSS templates were used in the development of the the Hero, Villain,
 # Javascript Design Tools  
 Two core goals of this project were depth of information and ease of use. However, as the amount of data hosted by our site grew, the average time spent searching for one specific villain or hero grew exponentially. Our two most important design ideals were seemingly at odds with each other.  
   
-However, with the assistance of several Javascript scripts we were able to create clever, effective solutions to this dilemma. Specifically, we implemented sorting and pagination with Javascript.
+However, with the assistance of several Javascript scripts we were able to create clever, effective solutions to this dilemma. Specifically, we implemented sorting and pagination with Javascript. These two approaches allowed us to present large volumes of data in an efficient, user-friendly manner while maintaing the aesthetics of the rest of the site.
    
 ## Sorting
-     
+Each of our three "model" pages (Superhero, Supervillain, Organization) contains a table which references the specific HTML pages of each of the entities of our models. As new entities are created and added to these tables, the number of rows grows. Past a certain point the user is forced to scroll down the page, losing sight of the column headers, and ultimately losing track of the data. Each row contains five attributes, which act as columns in the table. To assist the end user in their search for their desired endpoint, we have implemented Javascript sorting for our tables. 
   
+By treating each row, and in turn each element in that row, as instances in an array, we are able to construct a while loop to sort the table. Each index in the array is checked against the next element to see if its alphanumeric value exceeds that of its neighbor. This function is called after the user clicks the header of the column they wish to sort. The end result is a table of columns that are each alphabetically sort-able. 
   
 ## Pagination  
   
