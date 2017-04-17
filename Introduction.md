@@ -10,4 +10,6 @@ Use cases include: fans who want to read more about their favorite heroes and he
   
 
   ![Splash page on different devices](https://github.com/krkimery/krkimery.github.io/blob/master/wiki/splash%20diagram.jpg)  
-  _Image 2: The splash page of our site displays a different format for mobile and traditional users. This versatility allows our users to easily read information on tablets and mobile phones._
+  _Image 2: The splash page of our site displays a different format for mobile and traditional users. This versatility allows our users to easily read information on tablets and mobile phones._  
+  
+The secondary object of this project is to provide an educational experience to our team. As 5 students pursuing the Elements of Computing Certificate at the University of Texas at Austin, we relish the opportunity to experience a semi-professional work environment on a task spanning several months. Our experience on this project gave us working knowledge of, and hands-on experience with several software engineering tools common in the industry. Thus this project has personal, professional, and educational value. Experience with git, GitHub, slack, Agile development, SSH, and more. Although this project's scope is mostly constrained to web development, the project could be expanded to include calls to a database to get the information that populates our tables.
