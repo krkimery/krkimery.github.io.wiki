@@ -1,7 +1,9 @@
 To achieve our design ideals of a simple but effective build, we needed to make our content easily accessible to all potential users. We accomplished this task by creating a catchy and relevant domain name: ineedaherotosave.me  
   
 # Hosting  
-All content on the website is hosted on GitHub Pages. The website is based out of a repository following the GitHub pages naming system (krkimery.github.io). This automatically allows all of the content to be accessed using the repo's name as the URL. This is a feature GitHub affords to each of its users. Simply create a repository with the name: _username.github.io_ and your repository will be accessible via the URL: username.github.io.   
+  
+## GitHub Pages  
+All content on the website was hosted on GitHub Pages. The website is based out of a repository following the GitHub pages naming system (krkimery.github.io). This automatically allows all of the content to be accessed using the repo's name as the URL. This is a feature GitHub affords to each of its users. Simply create a repository with the name: _username.github.io_ and your repository will be accessible via the URL: username.github.io.   
   
   
 The downside of this feature of GitHub is that the only way for users to access the content is by remembering the difficult repository naming system. To allow our users to access our site without having to remember the complicated repo name we claimed a domain name (ineedaherotosave.me) using namecheap.com. Using their free DNS service , we pointed our newly claimed domain name at the IP address of our repo.  
