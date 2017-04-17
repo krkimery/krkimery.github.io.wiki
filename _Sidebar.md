@@ -4,7 +4,7 @@
   
 [**Collaboration Tools**](https://github.com/krkimery/krkimery.github.io/wiki/Collaboration-Tools)  
   
-[**Tools**](https://github.com/krkimery/krkimery.github.io/wiki/Tools)  
+[**Design Tools**](https://github.com/krkimery/krkimery.github.io/wiki/Design-Tools)  
   
 [**Hosting**](https://github.com/krkimery/krkimery.github.io/wiki/Hosting)  
   
