@@ -11,3 +11,8 @@ Slack is cloud-based team communication tool. Our team used Slack as a primary c
 ## Planning Poker  
   
   
+## Prezi  
+  
+  
+## SpeakDeck
+  
