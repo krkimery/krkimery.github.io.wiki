@@ -1,18 +1,4 @@
-Throughout the course of this undertaking, our team used many tools to assist us. Any project involving five people will necessarily encounter obstacles due to differing schedules and availability. To overcome this, our team often cooperated remotely, and couldn't discuss the project face-to-face. We achieved this with several collaboration tools.  
-  
-In pursuit of design excellence, the team drew inspiration from many online sources to implement the most responsive and user-friendly interfaces on the website. Several design tools aided us in the endeavor.  
-
-# Collaboration Tools  
-Our team made extensive use of several tools to facilitate communication and effective collaboration. The following tools allowed us to work cohesively while working remotely from each other.   
-## GitHub and Git
-Git, a version control tool, allows our team to coordinate work on different files and parts of a project without worrying about stepping on each other's toes.  
-  
-Our git repository was stored on GitHub. GitHub's issue tracking features allowed us to report on bugs and features in development to the whole team. GitHub Pages allowed our repository to be accessible via URL to the public.    
-![slack](https://www.icescrum.com/wp-content/uploads/2015/06/app-200x200.png)
-## Slack  
-Slack is cloud-based team communication tool. Our team used Slack as a primary communication tool during the development of our project. The ability to create separate channels for separate channels is an invaluable asset while working collaboratively on a multi-faceted project.
-  
-  
+Throughout the course of this undertaking, our team used many tools to assist us. In pursuit of design excellence, the team drew inspiration from many online sources to implement the most responsive and user-friendly interfaces on the website. Several design tools aided us in the endeavor.  
   
 # HTML/CSS Design Tools  
 During the course of the project, our team relied upon several design tools to ensure consistency and quality in our css. The following tools allowed us to achieve the sleek, and aesthetic user experience we set out to create in this endeavor.  
