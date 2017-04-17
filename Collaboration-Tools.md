@@ -22,6 +22,11 @@ These rough, voted-upon, estimates can be refined, updated and deleted as work o
 Finally, these stories can be closed. The website allows you to track how long each story took. These statistics allow you to reflect upon your estimation process. If your team is consistently under or over-estimating tasks, it may be necessary to reconsider the assumptions that are made at the outset of any story. If the team's estimation process is continually improved like this it leads to extremely accurate predictions. These accurate predictions are instrumental to success in an agile environment.  
   
 ## Prezi  
+The most important part of any project is its presentation. If the project can be pitched successfully, the entire endeavor can be won or lost. To this end, our team utilized [Prezi](https://prezi.com/) to collaboratively work on slides for our presentations.  
+  
+Prezi is a tool for creating and presenting information. Rather than a traditional slideshow, Prezi features a map overview of slides which allows presenters to seamlessly pan between slides and topics at will. This innovative format encourages a style of presenting known as "conversational presenting". Conversational presenting is a much more engaging style of presentation that avoids the monotony and boredom that have traditionally gone hand-in-hand with slideshow presentations.  
+  
+For a team made entirely of students, it is very challenging to line up schedules such that all group members are able to be physically present in a room to work together on any aspect of the project. Other resources on this page helped us remotely collaborate on other aspects of our project, Prezi is how we accomplished this task for our presentation.  
   
   
 ## SpeakDeck
