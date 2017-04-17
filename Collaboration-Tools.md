@@ -29,5 +29,7 @@ Prezi is a tool for creating and presenting information. Rather than a tradition
 For a team made entirely of students, it is very challenging to line up schedules such that all group members are able to be physically present in a room to work together on any aspect of the project. Other resources on this page helped us remotely collaborate on other aspects of our project, Prezi is how we accomplished this task for our presentation.  
   
   
-## SpeakDeck
+## Speaker Deck
+[Speaker Deck](https://speakerdeck.com/) is an online presentation sharing site owned by GitHub. Speaker Deck allows users to submit their presentations as PDFs and Speaker Deck turns them into "a beautiful online experience". Offline file storage for presentations is a risky and outdated approach. Often, presentations are given on a shared computer, and a presenter will have to risk compatibility issues or lost flash drives.  
   
+With online storage for presentations, such as that provided by Speak Deck, all of these potential disasters are averted. An incredible presentation can be created and shared on essentially any device with internet connectivity. Additionally, the sleek minimalism of the Speaker Deck website provides an inoffensive, ad free vehicle for a presenter to deliver their presentation.
