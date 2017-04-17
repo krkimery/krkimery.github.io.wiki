@@ -15,7 +15,7 @@ Users in each of the workstreams could quickly ask and answer questions, without
 This project relied upon the use of many, many different online tools and resources. Being able to quickly share links among team members in each of the channels was invaluable.
   
 ## Planning Poker  
-  
+Our team used an agile-like development process for all phases of our project. To this end, we used an online tool, known as [Planning Poker](http://www.planitpoker.com) 
   
 ## Prezi  
   
