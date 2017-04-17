@@ -15,7 +15,11 @@ Users in each of the workstreams could quickly ask and answer questions, without
 This project relied upon the use of many, many different online tools and resources. Being able to quickly share links among team members in each of the channels was invaluable.
   
 ## Planning Poker  
-Our team used an agile-like development process for all phases of our project. To this end, we used an online tool, known as [Planning Poker](http://www.planitpoker.com) 
+Our team used an agile-like development process for all phases of our project. To this end, we used an online tool, known as [Planning Poker](http://www.planitpoker.com) to execute agile. With this tool, we were able to create simple user stories. The next step of our development process would be to estimate the time to completion for each story. Planning poker allows the entire team to make their own estimate and each person individually votes on each story. The average that results from all of these estimates becomes a fair starting point estimate.  
+  
+These rough, voted-upon, estimates can be refined, updated and deleted as work on the story progresses. These estimations are created with certain assumptions, which may or may not end up coming to fruition. As such, the ability to update them as new information becomes available is invaluable to a development team.  
+  
+Finally, these stories can be closed. The website allows you to track how long each story took. These statistics allow you to reflect upon your estimation process. If your team is consistently under or over-estimating tasks, it may be necessary to reconsider the assumptions that are made at the outset of any story. If the team's estimation process is continually improved like this it leads to extremely accurate predictions. These accurate predictions are instrumental to success in an agile environment.  
   
 ## Prezi  
   
