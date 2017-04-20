@@ -21,6 +21,11 @@ These rough, voted-upon, estimates can be refined, updated and deleted as work o
   
 Finally, these stories can be closed. The website allows you to track how long each story took. These statistics allow you to reflect upon your estimation process. If your team is consistently under or over-estimating tasks, it may be necessary to reconsider the assumptions that are made at the outset of any story. If the team's estimation process is continually improved like this it leads to extremely accurate predictions. These accurate predictions are instrumental to success in an agile environment.  
   
+One example of a user story is:  
+User wants to be able to access information about their favorite superheroes online. They want facebook-style profile pages for each hero.  
+  
+The team individually voted on how long this story would take to complete. The result was an average of 2 work units. As more information became available, this estimate was updated and refined until the story was finished.  
+  
 ## Prezi  
 The most important part of any project is its presentation. If the project can be pitched successfully, the entire endeavor can be won or lost. To this end, our team utilized [Prezi](https://prezi.com/) to collaboratively work on slides for our presentations.  
   
